@@ -1,0 +1,16 @@
+import 'package:test/test.dart';
+import 'package:medusa_store_api_v2/medusa_store_api_v2.dart';
+
+// tests for AdminUpdateApiKey
+void main() {
+  final instance = AdminUpdateApiKeyBuilder();
+  // TODO add properties to the builder and call build()
+
+  group(AdminUpdateApiKey, () {
+    // The API key's title.
+    // String title
+    test('to test the property `title`', () async {
+      // TODO
+    });
+  });
+}

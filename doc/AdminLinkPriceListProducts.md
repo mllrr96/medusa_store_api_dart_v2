@@ -1,0 +1,15 @@
+# medusa_store_api_v2.model.AdminLinkPriceListProducts
+
+## Load the model package
+```
+import 'package:medusa_store_api_v2/api.dart';
+```
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**remove** | **BuiltList&lt;String&gt;** | The products to remove from the price list. | [optional] 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
